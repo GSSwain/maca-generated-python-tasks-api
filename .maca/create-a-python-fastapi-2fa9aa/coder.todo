@@ -1,0 +1,15 @@
+# Todo Progress for task: create-a-python-fastapi-2fa9aa (coder)
+
+- [x] T1: Project Initialization [SIMPLE] (depends: none)
+- [x] T2: Database Configuration [SIMPLE] (depends: T1)
+- [x] T3: ORM Model Definition [SIMPLE] (depends: T2)
+- [x] T4: Pydantic Schemas [SIMPLE] (depends: T3)
+- [x] T5: CRUD Repository [MEDIUM] (depends: T3, T4)
+- [x] T6: Task Router [MEDIUM] (depends: T5)
+- [x] T7: Main Application [SIMPLE] (depends: T6)
+- [x] T8: Unit Tests for CRUD [SIMPLE] (depends: T5)
+- [x] T9: Integration Tests [SIMPLE] (depends: T7, T8)
+- [x] T10: Alembic Migration [SIMPLE] (depends: T3)
+- [ ] Nudge requirement: You have not completed all the steps in the plan. Here is the feedback on what i
+- [ ] Nudge requirement: The QA Engineer ran compile, build, and automated tests (or reviewed testability
+- [ ] Nudge requirement: The Reviewer has audited your code and raised issues / corrections. Here is the 

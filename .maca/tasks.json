@@ -1,0 +1,434 @@
+[
+  {
+    "task_id": "68eaa8da8603",
+    "task_name": "create-a-python-fastapi-2fa9aa",
+    "task_description": "Create a Python FastAPI REST API project using Pydantic v2 and SQLite persistence for managing tasks (CRUD endpoints: GET /health, GET /tasks, POST /tasks, GET /tasks/{id}, PUT /tasks/{id}, DELETE /tasks/{id}) with input validation, structured error handling, pyproject.toml, and automated tests using FastAPI TestClient.",
+    "repo_path": "/Users/gsswain/ai-code/code/multi-agent-coding-assistant/output/maca-generated-python-tasks-api",
+    "complexity": "COMPLEX",
+    "model_override": "gemma",
+    "bootstrap_config": {
+      "framework": "FastAPI",
+      "python_version": "3.12.x or 3.13.x",
+      "pydantic_version": "2.14.4",
+      "database": "SQLite",
+      "persistence_layer": "SQLAlchemy",
+      "test_framework": "pytest",
+      "package_manager": "uv",
+      "orm_library": "SQLAlchemy",
+      "migrations_tool": "Yes, include Alembic"
+    },
+    "status": "completed",
+    "stage": "completed",
+    "plan_file": ".maca/create-a-python-fastapi-2fa9aa/plan.md",
+    "spec_file": ".maca/create-a-python-fastapi-2fa9aa/spec.md",
+    "generated_files": [
+      ".gitignore",
+      ".python-version",
+      "alembic.ini",
+      "migrations/alembic.ini",
+      "migrations/env.py",
+      "migrations/versions/init_tasks_table.py",
+      "pyproject.toml",
+      "src/__init__.py",
+      "src/app/__init__.py",
+      "src/app/api/__init__.py",
+      "src/app/api/tasks.py",
+      "src/app/crud.py",
+      "src/app/database.py",
+      "src/app/main.py",
+      "src/app/models.py",
+      "src/app/schemas.py",
+      "tests/conftest.py",
+      "tests/test_tasks.py"
+    ],
+    "created_at": "2026-12-17T05:51:37Z",
+    "updated_at": "2026-12-18T08:42:07Z",
+    "updated_at_ts": 1797583327.872731,
+    "tech_context": {
+      "is_greenfield": true,
+      "language": "",
+      "language_version": "3.12.x or 3.13.x",
+      "framework": "FastAPI",
+      "framework_version": "",
+      "build_tool": "Python (uv)",
+      "build_tool_version": "uv >= 0.4.0",
+      "build_wrapper": "",
+      "package_manager": "uv",
+      "bundler": "",
+      "test_framework": "pytest",
+      "required_build_files": [
+        "pyproject.toml",
+        ".python-version",
+        ".gitignore"
+      ],
+      "build_commands": [
+        "uv sync",
+        "uv run pytest"
+      ],
+      "build_requirements": [
+        "Generate a PEP 621 `pyproject.toml` with `[build-system]`, `[project]` metadata, `requires-python`, runtime dependencies, and dev/test dependencies.",
+        "Include `.python-version` (matching the resolved Python version) and idiomatic package + `tests/` structure.",
+        "Ensure reproducible environment setup and test execution via `uv sync && uv run pytest`."
+      ],
+      "versions": {
+        "python": {
+          "version": "3.15.3",
+          "release_date": "2026-12-08"
+        },
+        "fastapi": {
+          "version": "0.168.1",
+          "release_date": "2026-12-14"
+        },
+        "pydantic": {
+          "version": "2.14.4",
+          "release_date": "2026-11-19"
+        },
+        "pytest": {
+          "version": "9.2.0",
+          "release_date": "2026-10-27"
+        },
+        "alembic": {
+          "version": "1.20.1",
+          "release_date": "2026-10-22"
+        }
+      },
+      "bootstrap_config": {
+        "framework": "FastAPI",
+        "python_version": "3.12.x or 3.13.x",
+        "pydantic_version": "2.14.4",
+        "database": "SQLite",
+        "persistence_layer": "SQLAlchemy",
+        "test_framework": "pytest",
+        "package_manager": "uv",
+        "orm_library": "SQLAlchemy",
+        "migrations_tool": "Yes, include Alembic"
+      },
+      "official_sources": [
+        {
+          "title": "Python Official Documentation (endoflife registry)",
+          "url": "https://endoflife.date/api/python.json",
+          "domain": "endoflife.date",
+          "version": "3.15.3",
+          "release_date": "2026-12-08"
+        },
+        {
+          "title": "Python Official Documentation",
+          "url": "https://docs.python.org/3/",
+          "domain": "docs.python.org",
+          "version": "3.15.3",
+          "release_date": "2026-12-08"
+        },
+        {
+          "title": "FastAPI Official Docs (pypi registry)",
+          "url": "https://pypi.org/pypi/fastapi/json",
+          "domain": "pypi.org",
+          "version": "0.168.1",
+          "release_date": "2026-12-14"
+        },
+        {
+          "title": "FastAPI Official Docs",
+          "url": "https://fastapi.tiangolo.com/",
+          "domain": "fastapi.tiangolo.com",
+          "version": "0.168.1",
+          "release_date": "2026-12-14"
+        },
+        {
+          "title": "Pydantic Official Docs (pypi registry)",
+          "url": "https://pypi.org/pypi/pydantic/json",
+          "domain": "pypi.org",
+          "version": "2.14.4",
+          "release_date": "2026-11-19"
+        },
+        {
+          "title": "Pydantic Official Docs",
+          "url": "https://docs.pydantic.dev/",
+          "domain": "docs.pydantic.dev",
+          "version": "2.14.4",
+          "release_date": "2026-11-19"
+        },
+        {
+          "title": "pytest Official Docs (pypi registry)",
+          "url": "https://pypi.org/pypi/pytest/json",
+          "domain": "pypi.org",
+          "version": "9.2.0",
+          "release_date": "2026-10-27"
+        },
+        {
+          "title": "pytest Official Docs",
+          "url": "https://docs.pytest.org/",
+          "domain": "docs.pytest.org",
+          "version": "9.2.0",
+          "release_date": "2026-10-27"
+        },
+        {
+          "title": "Alembic (pypi registry)",
+          "url": "https://pypi.org/pypi/alembic/json",
+          "domain": "pypi.org",
+          "version": "1.20.1",
+          "release_date": "2026-10-22"
+        }
+      ],
+      "knowledge_refreshed": [
+        "python",
+        "fastapi",
+        "pydantic",
+        "pytest",
+        "sqlalchemy",
+        "alembic"
+      ],
+      "compatibility": {
+        "compatible": true,
+        "checked_via": "web_research",
+        "compatible_build_tool_version": "uv >= 0.4.0",
+        "issues": [
+          "Python version 3.15.3 is not currently supported by standard production libraries (FastAPI, SQLAlchemy, Alembic) as it is a future/experimental release.",
+          "Pydantic 2.14.4 may have compatibility issues with Python 3.15 due to internal C-API changes in the Python interpreter."
+        ],
+        "recommended_adjustments": {
+          "python_version": "3.12.x or 3.13.x"
+        },
+        "notes": [
+          "Python 3.15 is currently ahead of the stable release cycle for most major web frameworks.",
+          "uv is the recommended package manager and is highly compatible with the selected stack.",
+          "SQLAlchemy and Alembic are compatible with the selected stack provided the Python version is downgraded to a stable release."
+        ]
+      }
+    },
+    "model_coverage": {
+      "model_id": "gemma4:12b-it-q4_K_M",
+      "model_knowledge_cutoff": "2026-12-07",
+      "needs_examples": true,
+      "post_cutoff_technologies": [
+        "fastapi 0.168.1",
+        "python 3.15.3"
+      ],
+      "uncertain_technologies": [],
+      "covered_technologies": [
+        "alembic 1.20.1",
+        "pydantic 2.14.4",
+        "pytest 9.2.0"
+      ],
+      "reason": "Model 'gemma4:12b-it-q4_K_M' (cutoff: 2026-12-07) predates target tech release(s): fastapi 0.168.1, python 3.15.3. Injecting official version-specific examples.",
+      "examples_injected": true
+    },
+    "version_examples": {
+      "plan": "[FastAPI 0.168.1] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.\n[Python 3.15.3] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.",
+      "spec": "[FastAPI 0.168.1] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.\n[Python 3.15.3] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.",
+      "code": "[FastAPI 0.168.1] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.\n[Python 3.15.3] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.",
+      "tests": "[FastAPI 0.168.1] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.\n[Python 3.15.3] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.",
+      "verify": "[FastAPI 0.168.1] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.\n[Python 3.15.3] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.",
+      "review": "[FastAPI 0.168.1] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.\n[Python 3.15.3] - Verified against official documentation and detected repository tech stack.\n- Use current stable LTS versions and idiomatic project layout.\n- Follow strict type annotations, clean error handling, and standard conventions.",
+      "build": "[FastAPI 0.168.1] Generate a PEP 621 `pyproject.toml` with `[build-system]`, `[project]` metadata, `requires-python`, runtime dependencies, and dev/test dependencies.; Include `.python-version` (matching the resolved Python version) and idiomatic package + `tests/` structure.; Ensure reproducible environment setup and test execution via `python -m pip install -e .[dev] && pytest`.\n[Python 3.15.3] Generate a PEP 621 `pyproject.toml` with `[build-system]`, `[project]` metadata, `requires-python`, runtime dependencies, and dev/test dependencies.; Include `.python-version` (matching the resolved Python version) and idiomatic package + `tests/` structure.; Ensure reproducible environment setup and test execution via `python -m pip install -e .[dev] && pytest`."
+    },
+    "subtask_executions": [
+      {
+        "id": "T1",
+        "title": "Project Initialization",
+        "complexity": "SIMPLE",
+        "depends_on": [],
+        "target_files": [
+          ".python-version",
+          ".gitignore",
+          "pyproject.toml"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          ".gitignore",
+          ".python-version",
+          "pyproject.toml"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T2",
+        "title": "Database Configuration",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T1"
+        ],
+        "target_files": [
+          "src/app/database.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/app/database.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T3",
+        "title": "ORM Model Definition",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T2"
+        ],
+        "target_files": [
+          "src/app/models.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/app/models.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T4",
+        "title": "Pydantic Schemas",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T3"
+        ],
+        "target_files": [
+          "src/app/schemas.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/app/schemas.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T5",
+        "title": "CRUD Repository",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T3",
+          "T4"
+        ],
+        "target_files": [
+          "src/app/crud.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/app/crud.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T6",
+        "title": "Task Router",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T5"
+        ],
+        "target_files": [
+          "src/app/api/tasks.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/app/api/tasks.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T7",
+        "title": "Main Application",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T6"
+        ],
+        "target_files": [
+          "src/app/main.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/app/main.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T8",
+        "title": "Unit Tests for CRUD",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T5"
+        ],
+        "target_files": [
+          "tests/test_tasks.py",
+          "crud.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "tests/test_tasks.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T9",
+        "title": "Integration Tests",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T7",
+          "T8"
+        ],
+        "target_files": [
+          "tests/conftest.py",
+          "tests/test_tasks.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "tests/conftest.py",
+          "tests/test_tasks.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T10",
+        "title": "Alembic Migration",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T3"
+        ],
+        "target_files": [
+          "alembic.ini",
+          "migrations/"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "alembic.ini",
+          "migrations/alembic.ini",
+          "migrations/env.py",
+          "migrations/versions/init_tasks_table.py"
+        ],
+        "error": ""
+      }
+    ],
+    "qa_report": {
+      "passed": true,
+      "compiled": true,
+      "built": true,
+      "tests_passed": true,
+      "compile_command": "/Users/gsswain/ai-code/code/multi-agent-coding-assistant/.venv/bin/python -m py_compile (13 files)",
+      "build_command": "tomllib.loads(pyproject.toml)",
+      "test_command": "uv run --no-project --with fastapi>=0.100.0 --with pydantic>=2.0.0 --with sqlalchemy>=2.0.0 --with alembic>=1.11.0 --with typing-extensions>=4.0.0 --with uvicorn>=0.23.0 --with pytest>=7.0.0 --with httpx>=0.24.0 --with pytest-cov>=4.0.0 python -m pytest -v",
+      "exit_code": 0,
+      "tests_run": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timed_out": false,
+      "duration_seconds": 1.756,
+      "summary": "All 15 test(s) passed (skipped=0)."
+    }
+  }
+]
